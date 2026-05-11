@@ -1,0 +1,8 @@
+.env
+data/
+certs/
+__pycache__/
+*.pyc
+*.pem
+*.log
+node_modules/
